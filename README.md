@@ -135,18 +135,20 @@ FORZY_SPRINT3_QML/
 
 ## Instalação no macOS
 
-Use **Python 3.10.x** (ambiente validado: 3.10.12). Evite forçar `scikit-learn==1.8.0` em Python 3.10; o projeto usa uma faixa compatível com os artefatos em `models/`.
+Use **Python 3.10.x** (ambiente validado: Python 3.10.12).
 
-Se o projeto estiver no **Desktop com iCloud**, a pasta `.venv` pode ser evictada. O `setup_mac.sh` cria `.venv.nosync` (fora da sincronização) e aponta `.venv` para ela.
+### Configuração automática — recomendada
 
-Configuração automática:
+Na raiz do projeto, execute:
 
 ```bash
 chmod +x setup_mac.sh start_api.sh start_dashboard.sh
 ./setup_mac.sh
 ```
 
-Configuração manual:
+### Configuração manual — alternativa
+
+Caso prefira configurar o ambiente manualmente:
 
 ```bash
 python3 -m venv .venv
@@ -156,21 +158,8 @@ python -m pip install "setuptools<82"
 python -m pip install -r requirements.txt
 ```
 
-Valide os dados e o produto:
-
-```bash
-python scripts/validate_forzy_data.py
-python scripts/smoke_test.py
-```
-
-Resultado esperado do smoke test: `6/6 checks aprovados`.
-
-Sempre use o interpretador da venv do projeto:
-
-```bash
-./.venv/bin/python
-```
-
+> **Observação para macOS com iCloud:** se o projeto estiver no Desktop sincronizado pelo iCloud, recomenda-se utilizar a configuração automática (`setup_mac.sh`), que prepara o ambiente virtual de forma adequada para evitar problemas de carregamento da `.venv`.
+> 
 ## Como iniciar a API
 
 Em um terminal dedicado:
