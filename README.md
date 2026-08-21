@@ -1,5 +1,11 @@
 # FORZY — Digital Twin Industrial | Sprint 3
 
+## 🔗 Repositório oficial
+
+GitHub do projeto:
+
+https://github.com/pedrolmu/forzy-sprint3-qml-digital-twin
+
 **Disciplina:** Computação Quântica e IA  
 **Entrega:** Sprint 3 — Integração do QML ao Digital Twin (produto funcional)  
 **Cliente:** FORZY  
