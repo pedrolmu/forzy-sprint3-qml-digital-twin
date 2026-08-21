@@ -1,0 +1,20 @@
+{
+  "source": "Sprint 2 FORZY",
+  "features": [
+    "tensao_V",
+    "corrente_A",
+    "temperatura_C",
+    "rotacao_RPM",
+    "vibracao_mm_s",
+    "pressao_bar",
+    "eficiencia_pct",
+    "harmonicos_thd",
+    "corrente_partida_A",
+    "RMS_vibracao",
+    "curtose_corrente",
+    "entropia_espectral"
+  ],
+  "pca_components": 4,
+  "quantum_train_size": 120,
+  "note": "Modelos clássicos reproduzidos a partir do pipeline do notebook do Sprint 2."
+}
